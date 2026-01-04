@@ -1,0 +1,21 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Numeric Matrix Processor (Kotlin)/*
+!/Numeric Matrix Processor (Kotlin)/task/
+/Numeric Matrix Processor (Kotlin)/task/*
+!/Numeric Matrix Processor (Kotlin)/task/src
+!/Numeric Matrix Processor (Kotlin)/task/test
+
+# Project exclude paths
+/Topics/The Math library/Quadratic equation/out/
+/Topics/The Math library/Quadratic equation/out/production/classes/
